@@ -30,6 +30,7 @@ Ask a question, make a suggestion, share a project...
 * [3D printing](3D-printing)
 * [jetbot_ros - Robot Operating System (ROS) port](https://github.com/dusty-nv/jetbot_ros)
 * [AI for Makers Webinar](https://info.nvidia.com/ai-for-makers-learn-with-jetbot-reg-page.html?nvid=nv-int-84114)
-* [torch2trt](https://github.com/NVIDIA-AI-IOT/torch2trt)
+* [torch2trt - Easy PyTorch to TensorRT conversion](https://github.com/NVIDIA-AI-IOT/torch2trt)
+* [trt_pose - Fast human pose estimation](https://github.com/NVIDIA-AI-IOT/trt_pose)
 
 [![Analytics](https://ga-beacon.appspot.com/UA-135919510-1/jetbot/wiki/Home?pixel)](https://github.com/igrigorik/ga-beacon)
