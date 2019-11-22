@@ -8,8 +8,8 @@ Since we launched JetBot, several third party kits using Jetson Nano have emerge
 
 | Kit      | URL |
 |----------|-----|
-| WaveShare JetBot Kit | [WaveShare](https://www.waveshare.com/product/mini-pc/jetson/packages/jetbot-ai-kit-acce.htm) |
-| WaveShare JetBot Kit (includes Nano) | [WaveShare](https://www.waveshare.com/product/mini-pc/jetson/packages/jetbot-ai-kit.htm) |
+| WaveShare JetBot Kit |[Amazon.com](https://www.amazon.com/dp/B081LF98T8/), [WaveShare](https://www.waveshare.com/product/mini-pc/jetson/packages/jetbot-ai-kit-acce.htm) |
+| WaveShare JetBot Kit (includes Nano) | [Amazon.com](https://www.amazon.com/dp/B081LCJXML/), [WaveShare](https://www.waveshare.com/product/mini-pc/jetson/packages/jetbot-ai-kit.htm) |
 | SparkFun JetBot Kit | [SparkFun](https://www.sparkfun.com/products/15437) |
 | SparkFun JetBot Kit (includes Nano) | [SparkFun](https://www.sparkfun.com/products/15365) |
 | Seeed JetBot Kit | [Seeedstudio](https://www.seeedstudio.com/Seeedstudio-JetBot-Smart-Car-Kit-p-4055.html) |
