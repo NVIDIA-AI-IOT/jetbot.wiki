@@ -25,6 +25,7 @@ Ask a question, make a suggestion, share a project...
 
 ### Useful stuff
 
+* [Third Party Kits](third-party-kits)
 * [Battery tips](battery-tips)
 * [3D printing](3D-printing)
 * [jetbot_ros - Robot Operating System (ROS) port](https://github.com/dusty-nv/jetbot_ros)
